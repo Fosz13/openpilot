@@ -136,6 +136,9 @@ if arch != "larch64":
 
 # Arch-specific flags and paths
 if arch == "larch64":
+  # Fallback UAPI from sunnypilot 48ce9369a522d68714a2c6fe9ba3f73d054dc09f
+  # third_party/linux/include/{linux/ion.h,msm_ion.h}. Prefer AGNOS headers.
+  env.Append(CCFLAGS=["-idirafter", Dir("#third_party/pal23_ion").abspath])
   env["CC"] = "clang"
   env["CXX"] = "clang++"
   env.Append(LIBPATH=[
