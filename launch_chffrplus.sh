@@ -27,7 +27,7 @@ function agnos_init {
     # The AGNOS 11.8 Python environment lacks Jeepney, required by the Wi-Fi UI.
     # Scope the MIT-licensed 0.9.0 fallback from AGNOS 18.4 to the updater only.
     PYTHONPATH="${PYTHONPATH:+$PYTHONPATH:}$DIR/system/hardware/tici/updater_deps" \
-      "$DIR/system/hardware/tici/updater" "$AGNOS_PY" "$MANIFEST"
+      python3 "$DIR/system/hardware/tici/updater_touch.py" "$DIR/system/hardware/tici/updater" "$AGNOS_PY" "$MANIFEST"
   fi
 }
 
