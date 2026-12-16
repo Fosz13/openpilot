@@ -3,11 +3,20 @@ Import('env', 'common', 'msgq')
 cereal_dir = Dir('.')
 gen_dir = Dir('gen')
 
-# Build cereal
+# Generate schemas with the compiler and C++ plugin matching SConstruct's headers.
+import os
+import capnproto
+compiler = os.path.join(capnproto.BIN_DIR, 'capnp')
+plugin = os.path.join(capnproto.BIN_DIR, 'capnpc-c++')
+for tool in (compiler, plugin):
+  if not os.access(tool, os.X_OK):
+    raise RuntimeError(f"Missing executable Cap'n Proto tool: {tool}")
+
 schema_files = ['log.capnp', 'car.capnp', 'deprecated.capnp', 'custom.capnp']
-env.Command([f'gen/cpp/{s}.c++' for s in schema_files] + [f'gen/cpp/{s}.h' for s in schema_files],
+schemas = env.Command([f'gen/cpp/{s}.c++' for s in schema_files] + [f'gen/cpp/{s}.h' for s in schema_files],
             schema_files,
-            f"capnpc --src-prefix={cereal_dir.path} $SOURCES -o c++:{gen_dir.path}/cpp/")
+            f'"{compiler}" compile --src-prefix={cereal_dir.path} $SOURCES -o "{plugin}:{gen_dir.path}/cpp/"')
+env.Depends(schemas, [File(compiler), File(plugin)])
 
 cereal = env.Library('cereal', [f'gen/cpp/{s}.c++' for s in schema_files])
 
