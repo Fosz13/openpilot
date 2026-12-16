@@ -81,7 +81,23 @@ function launch {
   # start manager
   cd system/manager
   if [ ! -f $DIR/prebuilt ]; then
-    ./build.py
+    if [ -f /AGNOS ]; then
+      local deps
+      if ! deps=$(python3 ./pal23_deps.py 2>/tmp/pal23-deps.log); then
+        python3 - <<'PYERR'
+from openpilot.common.text_window import TextWindow
+from pathlib import Path
+with TextWindow("Dependency check failed\n" + Path("/tmp/pal23-deps.log").read_text()[-650:]) as window:
+  window.wait_for_exit()
+PYERR
+        exit 1
+      fi
+      if [ -n "$deps" ]; then
+        export PAL23_BUILD_DEPS="$deps"
+        export PYTHONPATH="$deps:$PYTHONPATH"
+      fi
+    fi
+    ./build.py || exit 1
   fi
   ./manager.py
 

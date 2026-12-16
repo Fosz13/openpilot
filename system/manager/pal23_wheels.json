@@ -1,0 +1,62 @@
+{
+  "acados": [
+    "https://github.com/commaai/dependencies/releases/download/acados/v0.2.2/acados-0.2.2-py3-none-linux_aarch64.whl",
+    "b86d437848039c1150043707664e0c502649bef25fe631190750d4056c4f5163",
+    11653110
+  ],
+  "bzip2": [
+    "https://github.com/commaai/dependencies/releases/download/bzip2/v1.0.8/bzip2-1.0.8-py3-none-linux_aarch64.whl",
+    "19d8a0b7161b0169be3aafc184792cecb7caa16279944cce3b1fe09da17f2f6d",
+    38328
+  ],
+  "capnproto": [
+    "https://github.com/commaai/dependencies/releases/download/capnproto/v1.0.1/capnproto-1.0.1-py3-none-linux_aarch64.whl",
+    "dc5701bf52df5bea1e9d4223c59499c9c58bd8561e35a547fac64d3ec4cb929d",
+    2502395
+  ],
+  "catch2": [
+    "https://github.com/commaai/dependencies/releases/download/catch2/v2.13.10/catch2-2.13.10-py3-none-any.whl",
+    "d4bb17d98196c2b874dbcd90cc940eae8da3547e8f8722d0798b200d5f866ac7",
+    136918
+  ],
+  "eigen": [
+    "https://github.com/commaai/dependencies/releases/download/eigen/v3.4.0/eigen-3.4.0-py3-none-linux_aarch64.whl",
+    "b02ee704aa964d9d7bafb53cc0e096680e4a3b4f6fb1cd98b0a85c7298f3dc0a",
+    2250657
+  ],
+  "ffmpeg": [
+    "https://github.com/commaai/dependencies/releases/download/ffmpeg/v7.1.0/ffmpeg-7.1.0-py3-none-linux_aarch64.whl",
+    "ce758b64c0343574e18ab97cbcff1e29868c66ccc5e0c866b5970266451203d4",
+    11743600
+  ],
+  "json11": [
+    "https://github.com/commaai/dependencies/releases/download/json11/v20170411.0/json11-20170411.0-py3-none-linux_aarch64.whl",
+    "c613c7aa8bccd3788ce8a3fe035fd85b119ca57546e2a0297c77434f0f16d447",
+    41562
+  ],
+  "libjpeg": [
+    "https://github.com/commaai/dependencies/releases/download/libjpeg/v3.1.0/libjpeg-3.1.0-py3-none-linux_aarch64.whl",
+    "bf4992ee5805160b9293af03262e4abdbaf600fdc45f383f03cd8b90fe5cbc99",
+    258211
+  ],
+  "libyuv": [
+    "https://github.com/commaai/dependencies/releases/download/libyuv/v1922.0/libyuv-1922.0-py3-none-linux_aarch64.whl",
+    "1659e55a357f732836e5ed2a17fa65e715a11bf9bfa6d305e71fd7ac00a8e475",
+    267013
+  ],
+  "ncurses": [
+    "https://github.com/commaai/dependencies/releases/download/ncurses/v6.5/ncurses-6.5-py3-none-linux_aarch64.whl",
+    "4a43a3026b624a0b5b4a0a4cbbf02f39b5772ba0cbc7c22a1858f4ed12e422d1",
+    260361
+  ],
+  "zeromq": [
+    "https://github.com/commaai/dependencies/releases/download/zeromq/v4.3.5/zeromq-4.3.5-py3-none-linux_aarch64.whl",
+    "16354f143e35eadc5262ab91d4d9c95172c2e426d64e09b9fc6acd36d655cda2",
+    833031
+  ],
+  "zstd": [
+    "https://github.com/commaai/dependencies/releases/download/zstd/v1.5.6/zstd-1.5.6-py3-none-linux_aarch64.whl",
+    "821f38d3419db06776af670a1b0bcbd2b44650826368629a87a59e1aa24413a4",
+    1001858
+  ]
+}
